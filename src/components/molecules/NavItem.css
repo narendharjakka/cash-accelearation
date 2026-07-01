@@ -1,0 +1,45 @@
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  color: #a2a2ad;
+  user-select: none;
+}
+
+.nav-item:hover {
+  background-color: rgba(255, 255, 255, 0.04);
+  color: #ffffff;
+}
+
+.nav-item:hover .nav-item-icon {
+  color: #ffffff;
+}
+
+.nav-item-active {
+  background-color: rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+}
+
+.nav-item-active:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.nav-item-icon {
+  flex-shrink: 0;
+  transition: color 0.2s ease-in-out;
+}
+
+.nav-item-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: inherit !important;
+  transition: color 0.2s ease-in-out;
+}
+
+.nav-item-label-active {
+  font-weight: 600;
+}

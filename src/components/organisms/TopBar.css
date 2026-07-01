@@ -1,0 +1,29 @@
+.topbar-organism {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  padding-bottom: 32px;
+  box-sizing: border-box;
+}
+
+.topbar-left {
+  flex: 1;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  margin-top: 4px;
+}
+
+@media (max-width: 768px) {
+  .topbar-organism {
+    padding-bottom: 20px;
+    align-items: center;
+  }
+  
+  .topbar-right {
+    margin-top: 0;
+  }
+}

@@ -1,0 +1,45 @@
+.avatar-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 20px;
+  transition: background-color 0.2s ease;
+}
+
+.avatar-container:hover {
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.avatar-image {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid rgba(108, 93, 211, 0.4);
+}
+
+.avatar-placeholder {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6c5dd3, #8d7ef2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  border: 1.5px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 2px 8px rgba(108, 93, 211, 0.2);
+}
+
+.avatar-chevron {
+  transition: transform 0.2s ease;
+}
+
+.avatar-container:hover .avatar-chevron {
+  transform: translateY(1px);
+  color: #ffffff;
+}

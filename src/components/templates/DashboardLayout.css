@@ -1,0 +1,35 @@
+.dashboard-layout-template {
+  min-height: 100vh;
+  background-color: #0c0c0e;
+  color: #ffffff;
+  display: flex;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+.dashboard-main-content {
+  margin-left: 260px;
+  flex: 1;
+  min-height: 100vh;
+  padding: 40px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+.dashboard-page-view {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 768px) {
+  .dashboard-layout-template {
+    flex-direction: column;
+  }
+
+  .dashboard-main-content {
+    margin-left: 0;
+    padding: 20px;
+  }
+}

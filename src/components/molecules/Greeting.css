@@ -1,0 +1,44 @@
+.greeting-molecule {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.greeting-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+}
+
+.wave-emoji {
+  display: inline-block;
+  animation: wave-animation 1.5s ease-in-out infinite;
+  transform-origin: 70% 70%;
+  cursor: default;
+}
+
+.greeting-molecule:hover .wave-emoji {
+  animation: wave-shake 0.5s ease-in-out infinite alternate;
+}
+
+.greeting-date {
+  color: #a2a2ad;
+  font-size: 14px;
+}
+
+@keyframes wave-animation {
+  0% { transform: rotate( 0.0deg) }
+  10% { transform: rotate(14.0deg) }
+  20% { transform: rotate(-8.0deg) }
+  30% { transform: rotate(14.0deg) }
+  40% { transform: rotate(-4.0deg) }
+  50% { transform: rotate(10.0deg) }
+  60% { transform: rotate( 0.0deg) }
+  100% { transform: rotate( 0.0deg) }
+}
+
+@keyframes wave-shake {
+  0% { transform: rotate(-10deg) }
+  100% { transform: rotate(20deg) }
+}
